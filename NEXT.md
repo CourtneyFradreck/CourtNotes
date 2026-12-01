@@ -2,8 +2,8 @@
 
 ## Now
 
-- [ ] Fix canonical URL: set site URL to blog.courtneyis.me (canonical, og:url, og:image currently point to courtnotes.netlify.app)
-- [ ] Update footer year (still © 2025)
+- [x] Fix canonical URL: set site URL to blog.courtneyis.me (canonical, og:url, og:image currently point to courtnotes.netlify.app)
+- [x] Update footer year (still © 2025)
 
 ## Soon
 
